@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["B783GJN525.com.melonapp.fileexplorer.kmp-file-explorer"],
+        "components": [
+          { "/": "/melon-plugin-market/market/plugins/*", "comment": "Market plugin pages open in Melon" }
+        ]
+      }
+    ]
+  }
+}
