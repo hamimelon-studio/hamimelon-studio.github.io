@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.melonapp.fileexplorer",
+      "sha256_cert_fingerprints": ["DD:9F:A0:09:88:52:EC:6A:6E:AC:B8:A5:A7:96:E2:DE:B5:CB:AD:E5:8A:A1:BA:38:BD:A4:6B:99:C5:62:47:72"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.melonapp.fileexplorer.debug",
+      "sha256_cert_fingerprints": ["DF:59:B0:AC:7A:A0:A1:0E:B4:56:AD:5B:F0:A5:B4:6A:24:F2:E8:26:AD:92:E4:3B:23:C4:50:57:CE:A6:B5:C3"]
+    }
+  }
+]
