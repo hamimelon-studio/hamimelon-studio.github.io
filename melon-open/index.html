@@ -18,10 +18,22 @@
   // never loads. Elsewhere, go on to the note's page on its git host.
   (function () {
     var to = new URLSearchParams(location.search).get("to") || "";
-    if (/^https?:\/\//i.test(to)) {
-      location.replace(to);
+    var target;
+    try { target = new URL(to); } catch (e) { target = null; }
+    var msg = document.getElementById("msg");
+    if (!target || !/^https?:$/.test(target.protocol)) {
+      msg.textContent = "This link names no note.";
+    } else if (target.hostname === "github.com") {
+      location.replace(target.href);
     } else {
-      document.getElementById("msg").textContent = "This link names no note.";
+      // Someone's own git server: never sent there unasked (this page must not redirect anywhere on its own).
+      msg.textContent = "This note is on ";
+      var a = document.createElement("a");
+      a.href = target.href;
+      a.rel = "noopener noreferrer";
+      a.textContent = target.host;
+      msg.appendChild(a);
+      msg.appendChild(document.createTextNode(". Continue only if you know that server."));
     }
   })();
 </script>
