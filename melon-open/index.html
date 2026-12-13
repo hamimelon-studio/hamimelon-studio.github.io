@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Opening the note</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 40px 16px; background: #F4F2EE; color: #1d1d1f; text-align: center; }
+  a { color: #0a7f73; }
+  @media (prefers-color-scheme: dark) { body { background: #15161A; color: #e8e8ea; } a { color: #3fd1bf; } }
+</style>
+</head>
+<body>
+<p id="msg">Opening the note&hellip;</p>
+<script>
+  // A note shared from Melon Realm: with Melon installed the phone opens it there and this page
+  // never loads. Elsewhere, go on to the note's page on its git host.
+  (function () {
+    var to = new URLSearchParams(location.search).get("to") || "";
+    if (/^https?:\/\//i.test(to)) {
+      location.replace(to);
+    } else {
+      document.getElementById("msg").textContent = "This link names no note.";
+    }
+  })();
+</script>
+<noscript><p>Open the note: the address after <code>?to=</code> in this link.</p></noscript>
+</body>
+</html>

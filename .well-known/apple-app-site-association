@@ -4,7 +4,8 @@
       {
         "appIDs": ["B783GJN525.com.melonapp.fileexplorer.kmp-file-explorer"],
         "components": [
-          { "/": "/melon-plugin-market/market/plugins/*", "comment": "Market plugin pages open in Melon" }
+          { "/": "/melon-plugin-market/market/plugins/*", "comment": "Market plugin pages open in Melon" },
+          { "/": "/melon-open/*", "comment": "Shared repo notes open in Melon" }
         ]
       }
     ]
